@@ -1,25 +1,30 @@
-# pomodoro-timer
-A minimal pomodoro timer created using HTML, CSS and JavaScript
+# Pomodoro Timer
+
+A simple and efficient Pomodoro timer built using HTML, CSS, and JavaScript.
 
 ## Screenshots
+
 ![Pomodoro app asking to choose a starting mode](./screenshots/starting-mode.png)
 
 ![Pomodoro app in use in the pomodoro mode](./screenshots/pomodoro.png)
 
-![Settings modal to customise timings, font and accent color](./screenshots/settings-modal.png)
+![Settings modal to customize timings, font, and accent color](./screenshots/settings-modal.png)
 
 ## Features
-- Choose between pomodoro, short break and long break modes
-- From selected mode, countdown until 0
-- Show timer progress in tab title
-- Play sound when timer finishes
 
-## Technologies
-- HTML5
-- CSS3
-- JavaScript (ES6)
+- Switch easily between Pomodoro, short break, and long break modes  
+- Countdown timer that runs until zero based on the selected mode  
+- Timer progress displayed dynamically in the browser tab title  
+- Sound notification plays when the timer completes  
+
+## Technologies Used
+
+- HTML5  
+- CSS3  
+- JavaScript (ES6)  
 
 ## Inspiration
-This application is based on a [FrontEndMentor challenge](https://www.frontendmentor.io/challenges/pomodoro-app-KBFnycJ6G).
 
-The changes made were to reduce the number of additional interactions, putting the focus on work and productivity - while keeping a minimal interface.
+This project is inspired by a [FrontEndMentor challenge](https://www.frontendmentor.io/challenges/pomodoro-app-KBFnycJ6G).
+
+The design focuses on minimizing distractions by reducing unnecessary interactions, emphasizing productivity with a clean and straightforward interface.
